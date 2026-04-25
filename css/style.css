@@ -5,18 +5,26 @@ body {
 }
 
 h1 {
+    text-align: center;
+    color: #1f6f5b;
+    margin-top: 30px;
     font-weight: bold;
     margin-bottom: 10px;
 }
 
 h2 {
+    text-align: center;
+    color: #1f6f5b;
     margin-top: 20px;
     font-weight: 600;
 }
 
 p {
+    text-align: center;
     font-size: 1.1rem;
-    line-height: 1.7;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 10px auto;
     color: #444;
 }
 
@@ -30,7 +38,9 @@ img:hover {
 }
 
 body {
-    background: #f4f7fb;
+    background: #eef6f2;
+    font-family: Arial, sans-serif;
+    color: #2c3e50;
 }
 
 section {
