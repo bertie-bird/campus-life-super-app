@@ -10,3 +10,13 @@ document.getElementById("tipBtn").addEventListener("click", function() {
     const randomIndex = Math.floor(Math.random() * tips.length);
     document.getElementById("tipText").textContent = tips[randomIndex];
 });
+
+document.getElementById("apiBtn").addEventListener("click", function() {
+
+    fetch("https://jsonplaceholder.typicode.com/posts/1")
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById("apiText").textContent = data.title;
+        });
+
+});
